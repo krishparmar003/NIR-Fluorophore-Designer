@@ -3,6 +3,6 @@ rdkit
 lightgbm
 scikit-learn
 pandas
-numpy<2
+numpy==2.0
 joblib
 ipykernel
