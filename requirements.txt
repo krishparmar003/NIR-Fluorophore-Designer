@@ -3,6 +3,7 @@ rdkit
 lightgbm
 scikit-learn
 pandas
-numpy==2.0
+numpy<2.0
 joblib
 ipykernel
+pyarrow<26
